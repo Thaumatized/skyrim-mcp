@@ -31,9 +31,9 @@ The `llama serve` command hosts a web interface that natively supports MCP.
 To use the Skyrim MCP server with the `llama.cpp` web interface:
 
 1.  **Build the project**: Run `pnpm run build` to generate the `dist` folder.
-2.  **Start the server**: Run `llama-server --mcp-servers-config mcp.json`.
+2.  **Start the server**: Run `llama serve --mcp-servers-config mcp.json`.
 
-The tools will automatically appear in the web interface and the tools menu, and `llama-server` will execute them when the model calls them.
+The tools will automatically appear in the web interface and the tools menu, and `llama serve` will execute them when the model calls them.
 
 ## Getting Started
 1.  **Clone the repository**
